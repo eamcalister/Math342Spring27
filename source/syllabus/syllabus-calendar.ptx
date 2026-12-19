@@ -8,10 +8,10 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Geometry, metrics</cell>
+            <cell>Monday</cell> <cell>Geometry, metrics (1A-D)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Isometries</cell>
+            <cell>Wednesday</cell> <cell>Isometries and Motions (1E)</cell>
         </row>
         <row>
             <cell>Friday</cell> <cell>Lines in R^2 (no book)</cell>
@@ -25,13 +25,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>More lines, rays, and segments</cell>
+            <cell>Monday</cell> <cell>More lines, rays, and segments (1E and 1F)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Angles</cell>
+            <cell>Wednesday</cell> <cell>Angle Measurement and Equivalence</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Congruence via motions</cell>
+            <cell>Friday</cell> <cell>Congruence via Motions is an Equivalence Relation (1J)</cell>
         </row>
     </tabular>
     </p>
@@ -48,7 +48,7 @@
             <cell>Wednesday</cell> <cell>Student Work</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Euclidean Axiom Proofs</cell>
+            <cell>Friday</cell> <cell>Student Work</cell>
         </row>
     </tabular>
     </p>
@@ -59,13 +59,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Zero and Straight Angles</cell>
+            <cell>Monday</cell> <cell>Presentations</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Vertical Angles, Point Reflections</cell>
+            <cell>Wednesday</cell> <cell>Exam 1</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>"Proof workshop"</cell>
+            <cell>Friday</cell> <cell>Half Lines and Zero Angle (2BC)</cell>
         </row>
     </tabular>
     </p>
@@ -76,13 +76,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Separation and Half-Planes</cell>
+            <cell>Monday</cell> <cell>The Straight Angle (2D)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Pasch's Theorem</cell>
+            <cell>Wednesday</cell> <cell>Vertical Angles and Reflection (2E and 2F)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Triangle Existence(?)</cell>
+            <cell>Friday</cell> <cell>February Mini-Break</cell>
         </row>
     </tabular>
     </p>
@@ -93,13 +93,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>SAS</cell>
+            <cell>Monday</cell> <cell>Sign of Angles and Continuity (3A and 3B)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>ASA and Isosceles</cell>
+            <cell>Wednesday</cell> <cell>Same Sign Lemmas (3D)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>SSS</cell>
+            <cell>Friday</cell> <cell>SAS and ASA (4A and 4B)</cell>
         </row>
     </tabular>
     </p>
@@ -110,13 +110,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Triangle Determination</cell>
+            <cell>Monday</cell> <cell>Isosceles Triangles (4C)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Review/Flex</cell>
+            <cell>Wednesday</cell> <cell>SSS (4D)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Exam 1</cell>
+            <cell>Friday</cell> <cell>Ambiguous Cases (4E)</cell>
         </row>
     </tabular>
     </p>
@@ -127,13 +127,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Perpendicular Bisector</cell>
+            <cell>Monday</cell> <cell>Angles and Perpendicular Bisectors (5A and 5B)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Uniqueness of Perpendicular</cell>
+            <cell>Wednesday</cell> <cell>Perpendiculars and Similar Triangles (5F and 6A)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Reflection Across a Line</cell>
+            <cell>Friday</cell> <cell>The Pythagorean Theorem (6B)</cell>
         </row>
     </tabular>
     </p>
@@ -144,13 +144,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Circles</cell>
+            <cell>Monday</cell> <cell>Neutral Geometry Intro (11 Intro)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Similarity Conditions</cell>
+            <cell>Wednesday</cell> <cell>Exam 2</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Two Angles in a Triangle (11A) </cell>
         </row>
     </tabular>
     </p>
@@ -161,13 +161,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Parallel Line Theorem</cell>
+            <cell>Monday</cell> <cell>Three Angles (11B)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Alternate Interior Angles, Consequences of Euclid V</cell>
+            <cell>Wednesday</cell> <cell>The Defect (11C)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Triangle Sum Theorem</cell>
+            <cell>Friday</cell> <cell>Three Angles in Euclidean (7B and 7C)</cell>
         </row>
     </tabular>
     </p>
@@ -178,13 +178,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Equivalences of the Parallel Postulate (briefly 11D)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Continued (more 11D)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>The Conformal Disc Model (12A)</cell>
         </row>
     </tabular>
     </p>
@@ -195,13 +195,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>More on the Conformal Disc Model (12A)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Proving the Model (12B and 12C)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>More Technical Lemmas (12C)</cell>
         </row>
     </tabular>
     </p>
@@ -212,13 +212,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Proving Hyperbolic Axioms (12D)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Continued Proving the Axioms (12D)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Continued Proving the Axioms (12D)</cell>
         </row>
     </tabular>
     </p>
@@ -229,13 +229,13 @@
     <p>
     <tabular>
         <row>
-            <cell>Monday</cell> <cell>Section?, Topic</cell>
+            <cell>Monday</cell> <cell>Results in Hyperbolic Geometry I (13A)</cell>
         </row>
         <row>
-            <cell>Wednesday</cell> <cell>Section?, Topic</cell>
+            <cell>Wednesday</cell> <cell>Results in Hyperbolic Geometry II (13D)</cell>
         </row>
         <row>
-            <cell>Friday</cell> <cell>Section?, Topic</cell>
+            <cell>Friday</cell> <cell>Review for Final Exam</cell>
         </row>
     </tabular>
     </p>
