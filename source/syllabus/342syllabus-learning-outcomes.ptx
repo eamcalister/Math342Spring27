@@ -1,0 +1,35 @@
+
+  <section xml:id="los"><title>Learning Outcomes</title>
+  <!--This version of the learning outcomes is for Math 121 and is GTPathways compliant.-->
+
+    <p>
+      This course is intended to build students' proof writing skills and their understanding of axiomatic methods in mathematics through the lens of Euclidean and Hyperbolic geometry. This course is intended to help future mathematicians and teachers of mathematics construct clear, rigorous mathematical proofs and explain how proofs establish results, reveal mathematical relationships, and deepen understanding.
+    </p>
+    <p>
+      Specific objectives include:
+      <ol>
+        <li>
+          <p>
+            Students will prove that a given metric space is a model of an axiomatic system by verifying that the axioms of the system hold in the model.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will prove standard theorems from Euclidean, Neutral, and Hyperbolic geometry using axiomatic methods.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will interpret and construct geometric diagrams to support proofs, while grounding their conclusions in axioms, definitions, and established theorems.
+          </p>
+        </li>
+        <li>
+          <p>
+            Students will demonstrate the ability to communicate mathematical ideas clearly and effectively in written form and presentations.
+          </p>
+        </li>
+      </ol>
+    </p>
+
+
+</section>
