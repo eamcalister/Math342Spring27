@@ -9,13 +9,13 @@
         <cell>Assignment Category</cell> <cell>Weight</cell>
       </row>
       <row>
-        <cell>Webwork (Online Homework System)</cell> <cell>25%</cell>
+        <cell>Pre-Class Work</cell> <cell>15%</cell>
       </row>
       <row>
-        <cell>Weekly Activities</cell> <cell>10%</cell>
+        <cell>Daily Homework</cell> <cell>25%</cell>
       </row>
       <row>
-        <cell>Three Midterm Exams</cell> <cell>15% each</cell>
+        <cell>Two Midterm Exams</cell> <cell>20% each</cell>
       </row>
       <row>
         <cell>Cumulative Final Exam</cell> <cell>20%</cell>
@@ -68,50 +68,27 @@
 
   
   <paragraphs xml:id="webwork">
-    <title>Webwork</title>
+    <title>Pre-Class Work</title>
     <p>
-      Webwork is our online homework system. An account has been created for you and a link posted on Canvas. You should check Webwork every class day for new assignments. Their due dates are posted with the assignment. Typically, Webwork assignments will be due at 11:59pm two business days after that section's material has been completed in class. Thus, we have the following:
-    </p>
-    <tabular>
-      <row header="yes">
-        <cell>Day</cell><cell>Day Due</cell>
-      </row>
-      <row>
-        <cell>Monday</cell><cell>Wednesday</cell>
-      </row>
-      <row>
-        <cell>Wednesday</cell><cell>Friday</cell>
-      </row>
-      <row>
-      <cell>Thursday</cell><cell>Monday</cell>
-      </row>
-      <row>
-        <cell>Friday</cell><cell>Tuesday</cell>
-      </row>
-    </tabular>
-    <p>
-      After the due date there will be a reduced credit period of 48 hours for each Webwork assignment in which you can receive 75% credit on all work completed.
-    </p>
-    <p>
-      Because online homework tells you if your answer is right or wrong as soon as you submit it, and for most questions you will be allowed multiple submissions, doing online homework may take you longer than doing written homework. So, give yourself plenty of time by starting your homework ASAP after it is assigned. This will give you time to do the assignment and get help if you need it.
+      Each day you will be assigned some reading and other activities to prepare for the next class period. This will always include pre-reading the next section(s) of the textbook. It will also include some other activity such as giving an example of a concept from the reading, annotating a diagram in anticipation of a proof we will be working through, or cataloging results that will be used in an upcoming proof. These assignments will be posted on Canvas weekly and will be due (on paper) at the beginning of class, followed by a brief discussio of the assignment. You will be allowed to work together on these assignments, but each student must turn in their own assignment.
     </p>
   </paragraphs>
   <paragraphs xml:id="weekly-activities">
-    <title>Weekly Activities</title>
+    <title>Daily Homework</title>
     <p>
-      Each week, typically on Thursdays, class time will be spent on an activity (such as a worksheet) intended to bring together material we have learned in the last week. Group work will be encouraged, but each student must turn in their own assignment.
+      The daily homework will be assigned on Canvas and will be due on Canvas two class days after it is assigned. You will be allowed to work together on these assignments, but each student must turn in their own assignment. <term>You are strongly discouraged from using generative AI on these assignments. Persistent use will result in an AI prohibition; please use office hours, your textbook, or classmates.</term> These assignments are where you will consolidate your understanding of the material and practice the skills you will need to succeed on exams.
     </p>
   </paragraphs>
   <paragraphs xml:id="midterm-exams">
     <title>Midterm Exams</title>
     <p>
-      There will be three midterm exams given in class on 9/19, 10/17, and 11/4. The class day before exams will be reserved for review. 
+      There will be two midterm exams given in class on 2/3 and 3/10. 
     </p>
   </paragraphs>
   <paragraphs xml:id="final">
     <title>Cumulative Final Exam</title>
     <p>
-      Your cumulative final exam will be Wednesday, December 10, from 7:30-9:30am. The room will be announced prior to the final exam.
+      Your cumulative final exam will be Tuesday, April 27, from 7:30-9:30am.
     </p>
   </paragraphs>
 </section>
