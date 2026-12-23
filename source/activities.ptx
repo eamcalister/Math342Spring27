@@ -7,13 +7,14 @@
 
     <introduction>
       <p>
-        These activities are designed to be used in class to help students understand the material. They are not graded, but students are encouraged to work on them in groups and ask the instructor for help when needed.
+        These are your daily reading and homework assignments. 
       </p>
     </introduction>
-    <xi:include href="./activities/113sample-wksht.ptx"/>
-    <xi:include href="./activities/121sample-wksht.ptx"/>
-    <xi:include href="./activities/221sample-wksht.ptx"/>
-    <xi:include href="./activities/222sample-wksht.ptx"/>
+    <section xml:id="sec-Week1">
+      <title>Week1</title>
+          <xi:include href="./activities/Week1/MonWeek1.ptx" />
+          <xi:include href="./activities/Week1/WedWeek1.ptx" />
+    </section>
     
 
     <!-- Add more xi:include files here to include them in the main course -->

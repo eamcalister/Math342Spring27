@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <!-- When creating a new activity, make a copy of this file with appropriate name -->
+        <handout margin="1in" bottom="1.25cm" xml:id="WednesdayWeek1" >
+            <title>Wednesday Week 1</title>
+            <subtitle>Geometry and Metrics</subtitle>
+            <introduction>
+                <p>
+                    The reading assignment is due at the beginning of class Friday. The homework assignment is due on Canvas at midnight on Monday.
+                </p>
+            </introduction>
+            <section xml:id="sec-WedWeek1ReadingAssignment">
+                <title>Reading Assignment</title>
+                <p>
+                    Read the following sections in the textbook:
+                </p>
+                <ul>
+                    <li><p>Read definition 1.9 in the book again. Use a picture to explain (it does not need to be a formal proof) why a line in <m>\mathbb{R}^2</m> with the Euclidean metric must be a line in the "normal" sense.</p></li>
+                </ul>
+        </section>
+        <section>
+            <title>Homework Assignment</title>
+            <p>
+                Complete the following problems from the textbook:
+            </p>
+            <ul>
+                <li>
+                    <p>1.5 (You may need to look up the definition of injective.)</p>
+                </li>
+                <li>
+                    <p>
+                        1.7 <term>Hint:</term> Use the map defined in the back of the book. To show it preserves distance, you will need to consider cases, e.g. <m>x_A \geq x_B</m> and <m>y_A\geq y_B</m>, etc.
+                    </p>
+                </li>
+            </ul>
+            </section>
+        </handout>
