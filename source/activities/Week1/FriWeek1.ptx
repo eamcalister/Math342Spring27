@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <!-- When creating a new activity, make a copy of this file with appropriate name -->
+        <handout margin="1in" bottom="1.25cm" xml:id="FriWeek1" >
+            <title>Friday Week 1</title>
+            <subtitle>Lines are Just "Normal Lines"</subtitle>
+            <introduction>
+                <p>
+                    In the homework, which we will start in class, we will show that lines in <m>\mathbb{R}^2</m> with the Euclidean metric are just "normal" lines. The reading assignment is due at the beginning of class Monday. The homework assignment is due on Canvas at midnight on Wednesday.
+                </p>
+            </introduction>
+            <section xml:id="sec-FriWeek1ReadingAssignment">
+                <title>Reading Assignment</title>
+                <p>
+                    Read the following sections in the textbook:
+                </p>
+                <ul>
+                    <li><p>Read <section-mark/> 1.F.</p></li>
+                    <li>
+                        <p>
+                            What is the difference between a line, a segment, and a ray?
+                        </p>
+                    </li>
+                </ul>
+        </section>
+        <section>
+            <title>Homework Assignment</title>
+            <p>
+                Here we will show that lines in <m>\mathbb{R}^2</m> with the Euclidean metric are just "normal" lines.
+            </p>
+            <exercise>
+                <introduction>
+                    <p>
+                        First we must show the following lemma: If <m>A = (x_A,y_A)</m>, <m>B = (x_B,y_B)</m>, and <m>C = (x_C,y_C)</m> are distinct points in <m>\mathbb{R}^2</m>, then <m>AC = AB + BC</m> implies <m>A</m>, <m>B</m>, and <m>C</m> are collinear.
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            Let <m>u_1 = x_B - x_A</m>, <m>u_2 = y_B - y_A</m>, <m>v_1 = x_C - x_B</m>, and <m>v_2 = y_C - y_B</m>. Show that <m>AC = AB + BC</m>
+                            <md>
+                                \sqrt{(u_1+v_1)^2 + (u_2 + v_2)^2} = \sqrt{u_1^2+ u_2^2} + \sqrt{v_1^2 + v_2^2}.
+                            </md>
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Do algebra with the equation in the previous part to show that <m>AC = AB + BC</m> implies <md>u_2^2v_1^2 - 2u_1u_2v_1v_2+ u_1^2v_2^2 = 0</md>. Use this to show that 
+                            <md>
+                            (u_2v_1 - u_1v_2)^2 = 0.  
+                            </md>
+                             
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Use the previous part to show that <m>AC = AB + BC</m> implies <md>u_2v_1 - u_1v_2 = 0</md>. Use this to show that <m>A</m>, <m>B</m>, and <m>C</m> are collinear. <term>Hint:</term> There are two cases to consider: <m>u_1 = 0</m> and <m>u_1 \neq 0</m>. In the former, the line is vertical. In the latter, you can divide by <m>u_1</m> to show that the slope of <m>AB</m> is equal to the slope of <m>BC</m>.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
+            </section>
+        </handout>
