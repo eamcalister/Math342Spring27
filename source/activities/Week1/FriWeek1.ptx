@@ -63,5 +63,27 @@
                     </statement>
                 </task>
             </exercise>
+
+            <exercise>
+                <introduction>
+                    <p>
+                        Now we can show that lines in <m>\mathbb{R}^2</m> with the Euclidean metric are just "normal" lines.
+                    </p>
+                </introduction>
+                <task>
+                    <statement>
+                        <p>
+                            Let <m>f:\mathbb{R}\to \mathbb{R}^2</m> be an isometry. Use the result of the previous exercise to show that <m>f(\mathbb{R})\subseteq L</m>, where <m>L</m> is a line in <m>\mathbb{R}^2</m> through <m>f(0)</m> and <m>f(1)</m>. <term>Hint:</term> Let <m>x\in \mathbb{R}</m>. Show that <m>f(x)</m> is on the line through <m>f(0)</m> and <m>f(1)</m>.
+                        </p>
+                    </statement>
+                </task>
+                <task>
+                    <statement>
+                        <p>
+                            Show that <m>f(\mathbb{R}) = L</m>. <term>Hint:</term> Let <m>c\in L</m>.  USe a distance argument to show that there is an <m>x\in \mathbb{R}</m> such that <m>f(x) = c</m>.
+                        </p>
+                    </statement>
+                </task>
+            </exercise>
             </section>
         </worksheet>

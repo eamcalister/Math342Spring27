@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+    <!-- When creating a new activity, make a copy of this file with appropriate name -->
+        <worksheet margin="1in" bottom="1.25cm" xml:id="MondayWeek2" >
+            <title>Monday Week 2</title>
+            <subtitle>Lines, Rays, and Segments</subtitle>
+            <introduction>
+                <p>
+                    The reading assignment is due at the beginning of class Wednesday. The homework assignment is due on Canvas at midnight on Friday.
+                </p>
+            </introduction>
+            <section xml:id="sec-MonWeek2ReadingAssignment">
+                <title>Reading Assignment</title>
+                <p>
+                    Read the following sections in the textbook:
+                </p>
+                <ul>
+                    <li><p>Read <section-mark/> 1.G and <section-mark/> 1.H.</p></li>
+                    <li>
+                        <p>
+                            Try to explain why the reals modulo <m>2\pi</m> should be what we use to measure angles in a way a trigonometry student would understand.
+                        </p>
+                    </li>
+                </ul>
+        </section>
+        <section>
+            <title>Homework Assignment</title>
+            <p>
+                Complete the following problems.
+            </p>
+
+                <exercise>
+
+                        <statement>
+                            <p>
+                                Textbook Problem 1.11. <term>Hint:</term> Use the fact that compositions of isometries are isometries.
+                            </p>
+                        </statement>
+                </exercise>
+                   
+                <exercise>
+                    <statement>
+                            <p>
+                        Textbook Problem 1.12. <term>Note:</term> This argument uses the same idea as 2b from the previous homework assignment.
+                     </p>
+                    </statement>
+                </exercise>
+                        
+
+            </section>
+        </worksheet>
