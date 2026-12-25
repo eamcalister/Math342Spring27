@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
     <!-- When creating a new activity, make a copy of this file with appropriate name -->
-        <handout margin="1in" bottom="1.25cm" xml:id="MondayWeek1" >
+        <worksheet margin="1in" bottom="1.25cm" xml:id="MondayWeek1" >
             <title>Monday Week 1</title>
             <subtitle>Geometry and Metrics</subtitle>
             <introduction>
@@ -30,19 +30,29 @@
         <section>
             <title>Homework Assignment</title>
             <p>
-                Complete the following problems from the textbook:
+                Complete the following problems.
             </p>
-            <ul>
-                <li>
-                    <p>
-                        1.3c. To show the triangle inequality, follow the hint in the back of the book.
-                    </p>
-                    <p>
-                        <term>Additional Part:</term> Draw a couple of pictures to illustrate what <m>d_{\infty}</m> measures between two points in the plane.
-                    </p>
-                </li>
-                <li>
-                    <p>
+
+                <exercise>
+                    <task>
+                        <statement>
+                            <p>
+                                1.3c. To show the triangle inequality, follow the hint in the back of the book.
+                            </p>
+                        </statement>
+                    </task>
+                    <task>
+                        <statement>
+                            <p>
+                                <term>Additional Part:</term> Draw a couple of pictures to illustrate what <m>d_{\infty}</m> measures between two points in the plane.
+                            </p>
+                        </statement>
+                    </task>
+                </exercise>
+                   
+                <exercise>
+                    <statement>
+                            <p>
                         1.4. <term>Hint:</term> The book says to add four triangle inequalities together. To figure out the four, the following diagram is useful:
                         <image>
 
@@ -70,7 +80,9 @@
 </prefigure>
 </image>   
                     </p>
-                </li>
-            </ul>
+                    </statement>
+                </exercise>
+                        
+
             </section>
-        </handout>
+        </worksheet>

@@ -14,6 +14,7 @@
       <title>Week1</title>
           <xi:include href="./activities/Week1/MonWeek1.ptx" />
           <xi:include href="./activities/Week1/WedWeek1.ptx" />
+          <xi:include href="./activities/Week1/FriWeek1.ptx" />
     </section>
     
 

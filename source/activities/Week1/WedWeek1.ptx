@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
     <!-- When creating a new activity, make a copy of this file with appropriate name -->
-        <handout margin="1in" bottom="1.25cm" xml:id="WednesdayWeek1" >
+        <worksheet margin="1in" bottom="1.25cm" xml:id="WednesdayWeek1" >
             <title>Wednesday Week 1</title>
             <subtitle>Isometries and Motions</subtitle>
             <introduction>
@@ -21,17 +21,38 @@
         <section>
             <title>Homework Assignment</title>
             <p>
-                Complete the following problems from the textbook:
+                Complete the following problems.
             </p>
-            <ul>
-                <li>
+            <exercise>
+                <statement>
                     <p>1.5 (You may need to look up the definition of injective.)</p>
-                </li>
-                <li>
-                    <p>
-                        1.7 <term>Hint:</term> Use the map defined in the back of the book. To show it preserves distance, you will need to consider cases, e.g. <m>x_A \geq x_B</m> and <m>y_A\geq y_B</m>, etc.
-                    </p>
-                </li>
-            </ul>
+                </statement>
+            </exercise>
+
+                <exercise>
+                    <introduction>
+                        <p>
+                            Consider the following functions from <m>\mathbb{R}^2</m> to <m>\mathbb{R}^2</m>:
+                            <md>
+                                f_1(x,y) = (x+2,y-1), \quad f_2(x,y) = (-x,-y), \quad f_3(x,y) = (2x,-y).
+                            </md>
+                        </p>
+                    </introduction>
+                    <task>
+                        <statement>
+                            <p>
+                                Determine which of these functions are isometries from <m>\mathbb{R}^2</m> to itself with the Euclidean metric. Justify your answers with a proof.
+                            </p>
+                        </statement>
+                    </task>
+                    <task>
+                        <statement>
+                            <p>
+                                For each of the functions, describe what the function does to the plane. For example, does it rotate the plane, reflect it, translate it, etc.?
+                            </p>
+                        </statement>
+                    </task>
+                </exercise>
+
             </section>
-        </handout>
+        </worksheet>

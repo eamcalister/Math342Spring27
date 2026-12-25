@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
     <!-- When creating a new activity, make a copy of this file with appropriate name -->
-        <handout margin="1in" bottom="1.25cm" xml:id="FriWeek1" >
+        <worksheet margin="1in" bottom="1.25cm" xml:id="FriWeek1" >
             <title>Friday Week 1</title>
             <subtitle>Lines are Just "Normal Lines"</subtitle>
             <introduction>
@@ -58,10 +58,10 @@
                 <task>
                     <statement>
                         <p>
-                            Use the previous part to show that <m>AC = AB + BC</m> implies <md>u_2v_1 - u_1v_2 = 0</md>. Use this to show that <m>A</m>, <m>B</m>, and <m>C</m> are collinear. <term>Hint:</term> There are two cases to consider: <m>u_1 = 0</m> and <m>u_1 \neq 0</m>. In the former, the line is vertical. In the latter, you can divide by <m>u_1</m> to show that the slope of <m>AB</m> is equal to the slope of <m>BC</m>.
+                            Use the previous part to show that <m>AC = AB + BC</m> implies <md>u_2v_1 - u_1v_2 = 0</md>. Use this to show that <m>A</m>, <m>B</m>, and <m>C</m> are collinear. <term>Hint:</term> There are two cases to consider: <m>u_1 = 0</m> and <m>u_1 \neq 0</m>. In the former, the line is vertical. In the latter, you can divide by <m>u_1</m> to show that the slope of <m>AB</m> is equal to the slope of <m>BC</m>. In either case, you can conclude that <m>A</m>, <m>B</m>, and <m>C</m> are collinear. Indeed, you should write down the equation of the line through <m>A</m> and <m>B</m> and show that <m>C</m> is on that line.
                         </p>
                     </statement>
                 </task>
             </exercise>
             </section>
-        </handout>
+        </worksheet>
