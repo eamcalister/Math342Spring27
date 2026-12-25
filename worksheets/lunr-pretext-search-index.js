@@ -70,7 +70,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Friday Week 1",
-  "body": " Friday Week 1  Lines are Just \"Normal Lines\"   In the homework, which we will start in class, we will show that lines in with the Euclidean metric are just \"normal\" lines. The reading assignment is due at the beginning of class Monday. The homework assignment is due on Canvas at midnight on Wednesday.    Reading Assignment  Read the following sections in the textbook:   Read 1.F.   What is the difference between a line, a segment, and a ray?      Homework Assignment  Here we will show that lines in with the Euclidean metric are just \"normal\" lines.    First we must show the following lemma: If , , and are distinct points in , then implies , , and are collinear.     Let , , , and . Show that        Do algebra with the equation in the previous part to show that implies . Use this to show that       Use the previous part to show that implies . Use this to show that , , and are collinear. Hint: There are two cases to consider: and . In the former, the line is vertical. In the latter, you can divide by to show that the slope of is equal to the slope of . In either case, you can conclude that , , and are collinear. Indeed, you should write down the equation of the line through and and show that is on that line.      "
+  "body": " Friday Week 1  Lines are Just \"Normal Lines\"   In the homework, which we will start in class, we will show that lines in with the Euclidean metric are just \"normal\" lines. The reading assignment is due at the beginning of class Monday. The homework assignment is due on Canvas at midnight on Wednesday.    Reading Assignment  Read the following sections in the textbook:   Read 1.F.   What is the difference between a line, a segment, and a ray?      Homework Assignment  Here we will show that lines in with the Euclidean metric are just \"normal\" lines.    First we must show the following lemma: If , , and are distinct points in , then implies , , and are collinear.     Let , , , and . Show that        Do algebra with the equation in the previous part to show that implies . Use this to show that       Use the previous part to show that implies . Use this to show that , , and are collinear. Hint: There are two cases to consider: and . In the former, the line is vertical. In the latter, you can divide by to show that the slope of is equal to the slope of . In either case, you can conclude that , , and are collinear. Indeed, you should write down the equation of the line through and and show that is on that line.       Now we can show that lines in with the Euclidean metric are just \"normal\" lines.     Let be an isometry. Use the result of the previous exercise to show that , where is a line in through and . Hint: Let . Show that is on the line through and .      Show that . Hint: Let . USe a distance argument to show that there is an such that .      "
 },
 {
   "id": "FriWeek1-5-3",
@@ -80,6 +80,42 @@ var ptx_lunr_docs = [
   "number": "1",
   "title": "",
   "body": "  First we must show the following lemma: If , , and are distinct points in , then implies , , and are collinear.     Let , , , and . Show that        Do algebra with the equation in the previous part to show that implies . Use this to show that       Use the previous part to show that implies . Use this to show that , , and are collinear. Hint: There are two cases to consider: and . In the former, the line is vertical. In the latter, you can divide by to show that the slope of is equal to the slope of . In either case, you can conclude that , , and are collinear. Indeed, you should write down the equation of the line through and and show that is on that line.    "
+},
+{
+  "id": "FriWeek1-5-4",
+  "level": "2",
+  "url": "FriWeek1.html#FriWeek1-5-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Now we can show that lines in with the Euclidean metric are just \"normal\" lines.     Let be an isometry. Use the result of the previous exercise to show that , where is a line in through and . Hint: Let . Show that is on the line through and .      Show that . Hint: Let . USe a distance argument to show that there is an such that .    "
+},
+{
+  "id": "MondayWeek2",
+  "level": "1",
+  "url": "MondayWeek2.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Monday Week 2",
+  "body": " Monday Week 2  Lines, Rays, and Segments   The reading assignment is due at the beginning of class Wednesday. The homework assignment is due on Canvas at midnight on Friday.    Reading Assignment  Read the following sections in the textbook:   Read 1.G and 1.H.   Try to explain why the reals modulo should be what we use to measure angles in a way a trigonometry student would understand.      Homework Assignment  Complete the following problems.    Textbook Problem 1.11. Hint: Use the fact that compositions of isometries are isometries.      Textbook Problem 1.12. Note: This argument uses the same idea as 2b from the previous homework assignment.     "
+},
+{
+  "id": "MondayWeek2-5-3",
+  "level": "2",
+  "url": "MondayWeek2.html#MondayWeek2-5-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Textbook Problem 1.11. Hint: Use the fact that compositions of isometries are isometries.   "
+},
+{
+  "id": "MondayWeek2-5-4",
+  "level": "2",
+  "url": "MondayWeek2.html#MondayWeek2-5-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  Textbook Problem 1.12. Note: This argument uses the same idea as 2b from the previous homework assignment.   "
 }
 ]
 
