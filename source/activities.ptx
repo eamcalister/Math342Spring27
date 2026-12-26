@@ -20,8 +20,8 @@
     <section xml:id="sec-Week2">
       <title>Week2</title>
           <xi:include href="./activities/Week2/MonWeek2.ptx" />
-          <!--xi:include href="./activities/Week2/WedWeek2.ptx" />
-          <xi:include href="./activities/Week2/FriWeek2.ptx" /-->
+          <xi:include href="./activities/Week2/WedWeek2.ptx" />
+          <xi:include href="./activities/Week2/FriWeek2.ptx" />
     </section>
     
 
